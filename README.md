@@ -264,6 +264,14 @@ Interactive Notation for Computational Graphs <https://mlajtos.github.io/moniel/
 
  ![hooooo](https://poloclub.github.io/ganlab/figures/figure-data-selected.png)
 
+## [torchvista](https://github.com/sachinhosmani/torchvista)
+
+torchvista is a notebook-based package that helps you interactively visualize any PyTorch model. It produces an
+interactive graph with collapsible nodes for nested modules, error-tolerant partial visualization and compressed
+views for repeating structures.
+
+![torchvista](https://i.sstatic.net/2fWgHQKM.gif)
+
 **References:**
 
 1) <https://datascience.stackexchange.com/questions/12851/how-do-you-visualize-neural-network-architectures>
